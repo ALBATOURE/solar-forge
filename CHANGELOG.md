@@ -5,3 +5,4 @@
 - 2026-03-22: add tests for the allowlist
 - 2026-03-23: improve error handling in deploy script
 - 2026-03-27: add tests for the allowlist
+- 2026-03-27: add batch mint support
