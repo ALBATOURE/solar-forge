@@ -9,3 +9,4 @@
 - 2026-03-28: bump dependency versions
 - 2026-03-30: reduce contract size
 - 2026-03-30: add .env.example
+- 2026-03-31: update contract compiler
