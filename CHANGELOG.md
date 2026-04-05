@@ -11,3 +11,4 @@
 - 2026-03-30: add .env.example
 - 2026-03-31: update contract compiler
 - 2026-04-04: add CI workflow
+- 2026-04-05: add collection config
